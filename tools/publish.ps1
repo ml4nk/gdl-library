@@ -58,6 +58,9 @@ $head = [IO.File]::ReadAllText("$repo\tools\readme_head.md", $utf8)
 $readme = $head.Replace('{{PACKAGES}}', ($pk -join "`n")).Replace('{{TABLE}}', ($rows -join "`n").Trim())
 [IO.File]::WriteAllText("$repo\README.md", $readme, $utf8)
 Write-Host 'README.md written'
+# site ml4nk reads the same manifest (pages/gdl_manifest.json); deploy the site separately
+$site = 'C:\Users\drid\YandexDisk\Claude\Расчеты\Онлайн\pages'
+if (Test-Path -LiteralPath $site) { Copy-Item "$repo\manifest.json" (Join-Path $site 'gdl_manifest.json'); Write-Host 'manifest -> site' }
 
 # 3. zips (UTF-8 entry names; one root folder so the archive opens as a library)
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }

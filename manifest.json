@@ -12,8 +12,8 @@
     "Equip":  {"dir": "Оборудование",     "ru": "Оборудование",                            "kz": "Жабдық",                                  "en": "Equipment"}
   },
   "requires": {
-    "kb_mep_filter": {"ru": "макрос kb_mep_filter (входит в комплект, КМ\\_ПМВ)", "en": "kb_mep_filter macro (included, КМ\\_ПМВ)"},
-    "gdl_bibl": {"ru": "библиотека kuvbur/gdl_bibl (подключить отдельно)", "en": "kuvbur/gdl_bibl library (install separately)", "url": "https://github.com/kuvbur/gdl_bibl"}
+    "kb_mep_filter": {"ru": "макрос kb_mep_filter (входит в комплект, КМ\\_ПМВ)", "kz": "kb_mep_filter макросы (жинаққа кіреді, КМ\\_ПМВ)", "en": "kb_mep_filter macro (included, КМ\\_ПМВ)"},
+    "gdl_bibl": {"ru": "библиотека kuvbur/gdl_bibl (подключить отдельно)", "kz": "kuvbur/gdl_bibl кітапханасы (бөлек қосу)", "en": "kuvbur/gdl_bibl library (install separately)", "url": "https://github.com/kuvbur/gdl_bibl"}
   },
   "objects": [
     {"file": "КМ\\UniClamp_v2.1.gsm", "sec": "KM", "ru": "Опора трубопровода хомутовая UniClamp", "kz": "UniClamp қамыт тірегі", "en": "UniClamp pipe clamp support", "req": ["kb_mep_filter"]},
