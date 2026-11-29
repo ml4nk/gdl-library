@@ -1,0 +1,72 @@
+{
+  "source_root": "C:\\Users\\drid\\YandexDisk\\Claude\\GDL\\Объекты GSM на GDL",
+  "repo": "ml4nk/gdl-library",
+  "archicad": "26+",
+  "sections": {
+    "KM":   {"dir": "КМ",                 "ru": "Металлоконструкции, опоры трубопроводов", "kz": "Металл конструкциялары, құбыр тіректері", "en": "Steel structures, pipe supports"},
+    "KZh":  {"dir": "КЖ",                 "ru": "Железобетон",                             "kz": "Темірбетон",                              "en": "Reinforced concrete"},
+    "VK":   {"dir": "ВК",                 "ru": "Водоотвод (ливневые лотки)",              "kz": "Су бұру (нөсер науалары)",                "en": "Drainage (storm channels)"},
+    "AR":   {"dir": "АР",                 "ru": "Архитектура",                             "kz": "Сәулет",                                  "en": "Architecture"},
+    "Valves": {"dir": "Запорная арматура", "ru": "Трубопроводная арматура (аммиак, пар)",  "kz": "Құбыр арматурасы (аммиак, бу)",           "en": "Pipe valves (ammonia, steam)"},
+    "Labels": {"dir": "Выноски",          "ru": "Выноски и обозначения",                   "kz": "Белгілер мен таңбалар",                   "en": "Labels and annotations"},
+    "Equip":  {"dir": "Оборудование",     "ru": "Оборудование",                            "kz": "Жабдық",                                  "en": "Equipment"}
+  },
+  "requires": {
+    "kb_mep_filter": {"ru": "макрос kb_mep_filter (входит в комплект, КМ\\_ПМВ)", "en": "kb_mep_filter macro (included, КМ\\_ПМВ)"},
+    "gdl_bibl": {"ru": "библиотека kuvbur/gdl_bibl (подключить отдельно)", "en": "kuvbur/gdl_bibl library (install separately)", "url": "https://github.com/kuvbur/gdl_bibl"}
+  },
+  "objects": [
+    {"file": "КМ\\UniClamp_v2.1.gsm", "sec": "KM", "ru": "Опора трубопровода хомутовая UniClamp", "kz": "UniClamp қамыт тірегі", "en": "UniClamp pipe clamp support", "req": ["kb_mep_filter"]},
+    {"file": "КМ\\Хомут неподвижной опоры v2.gsm", "sec": "KM", "ru": "Хомут неподвижной опоры", "kz": "Қозғалмайтын тірек қамыты", "en": "Fixed support clamp", "req": ["kb_mep_filter"]},
+    {"file": "КМ\\Упор У1 параметрический v2.gsm", "sec": "KM", "ru": "Упор У1 параметрический", "kz": "У1 параметрлік тірегіш", "en": "Parametric stop U1", "req": ["kb_mep_filter"]},
+    {"file": "КМ\\База колонны v1.gsm", "sec": "KM", "ru": "База колонны (9 типов, анкеры ГОСТ 24379.1)", "kz": "Колонна табаны (9 түрі, ГОСТ 24379.1 анкерлері)", "en": "Column base (9 types, GOST 24379.1 anchors)", "req": ["kb_mep_filter"]},
+    {"file": "КМ\\Болт v1.gsm", "sec": "KM", "ru": "Болт с гайками и шайбами", "kz": "Сомын мен шайбалы болт", "en": "Bolt with nuts and washers", "req": ["kb_mep_filter"]},
+    {"file": "КМ\\Анкер параметрический.gsm", "sec": "KM", "ru": "Анкер фундаментный параметрический", "kz": "Параметрлік іргетас анкері", "en": "Parametric foundation anchor", "req": ["kb_mep_filter"], "status": "beta"},
+    {"file": "КМ\\Фасонка v2.gsm", "sec": "KM", "ru": "Фасонка (редактируемый контур)", "kz": "Фасонка (өңделетін контур)", "en": "Gusset plate (editable outline)", "req": ["kb_mep_filter", "gdl_bibl"]},
+    {"file": "КМ\\Профиль универсальный v2.gsm", "sec": "KM", "ru": "Профиль универсальный (сортамент, двутавр переменного сечения)", "kz": "Әмбебап профиль (сортамент, ауыспалы қоставр)", "en": "Universal steel section (incl. tapered I-beam)", "req": ["kb_mep_filter", "gdl_bibl"], "status": "beta"},
+    {"file": "КМ\\Маркировка сборки v2.gsm", "sec": "KM", "ru": "Маркировка сборки", "kz": "Жинақ таңбалауы", "en": "Assembly mark", "req": ["kb_mep_filter", "gdl_bibl"]},
+    {"file": "КМ\\_ПМВ\\kb_mep_filter.gsm", "sec": "KM", "ru": "Макрос kb_mep_filter (нужен объектам КМ)", "kz": "kb_mep_filter макросы (КМ нысандарына қажет)", "en": "kb_mep_filter macro (used by KM objects)", "macro": true},
+
+    {"file": "КЖ\\Балка монолитная v1.gsm", "sec": "KZh", "ru": "Балка монолитная с армированием", "kz": "Арматураланған монолитті арқалық", "en": "Cast-in-place beam with reinforcement"},
+    {"file": "КЖ\\Колонна монолитная v1.gsm", "sec": "KZh", "ru": "Колонна монолитная с армированием", "kz": "Арматураланған монолитті колонна", "en": "Cast-in-place column with reinforcement"},
+    {"file": "КЖ\\Плита монолитная v1.gsm", "sec": "KZh", "ru": "Плита монолитная с армированием", "kz": "Арматураланған монолитті тақта", "en": "Cast-in-place slab with reinforcement"},
+    {"file": "КЖ\\Стена монолитная v1.gsm", "sec": "KZh", "ru": "Стена монолитная с армированием", "kz": "Арматураланған монолитті қабырға", "en": "Cast-in-place wall with reinforcement"},
+    {"file": "КЖ\\Фундамент столбчатый v1.gsm", "sec": "KZh", "ru": "Фундамент столбчатый с армированием", "kz": "Арматураланған бағаналы іргетас", "en": "Pad footing with reinforcement"},
+    {"file": "КЖ\\Гнутый стержень v1.gsm", "sec": "KZh", "ru": "Гнутый арматурный стержень (нахлёст по СП 63)", "kz": "Иілген арматура өзегі (СП 63 бойынша қабаттастыру)", "en": "Bent rebar (lap per SP 63)"},
+    {"file": "КЖ\\Массив стержней v1.gsm", "sec": "KZh", "ru": "Массив арматурных стержней", "kz": "Арматура өзектерінің жиыны", "en": "Rebar array"},
+    {"file": "КЖ\\Бетон v1.gsm", "sec": "KZh", "ru": "Бетон (объём в спецификацию)", "kz": "Бетон (спецификацияға көлем)", "en": "Concrete (volume for schedule)"},
+
+    {"file": "ВК\\Лотки ливневые\\Лоток v1.gsm", "sec": "VK", "ru": "Лоток водоотводный", "kz": "Су бұру науасы", "en": "Drainage channel"},
+    {"file": "ВК\\Лотки ливневые\\Заглушка лотка v1.gsm", "sec": "VK", "ru": "Заглушка лотка", "kz": "Науа бітеуіші", "en": "Channel end cap"},
+    {"file": "ВК\\Лотки ливневые\\Приемник лотка v1.gsm", "sec": "VK", "ru": "Пескоуловитель (приёмник) лотка", "kz": "Науа қабылдағышы", "en": "Channel catch basin"},
+    {"file": "ВК\\Лотки ливневые\\Проставка лотка v1.gsm", "sec": "VK", "ru": "Проставка лотка", "kz": "Науа аралық бөлігі", "en": "Channel spacer"},
+
+    {"file": "АР\\Сэндвич-панель v1.gsm", "sec": "AR", "ru": "Сэндвич-панели (ряд)", "kz": "Сэндвич-панельдер (қатар)", "en": "Sandwich panels (row)", "status": "beta"},
+
+    {"file": "Запорная арматура\\Аммиак\\AEVRA клапан соленоидный.gsm", "sec": "Valves", "ru": "AEVRA клапан соленоидный", "kz": "AEVRA соленоидты клапан", "en": "AEVRA solenoid valve"},
+    {"file": "Запорная арматура\\Аммиак\\AMLX клапан соленоидный двухступенчатый.gsm", "sec": "Valves", "ru": "AMLX клапан соленоидный двухступенчатый", "kz": "AMLX екі сатылы соленоидты клапан", "en": "AMLX two-step solenoid valve"},
+    {"file": "Запорная арматура\\Аммиак\\ASFV15-32 клапан предохранительный угловой v1.2.gsm", "sec": "Valves", "ru": "ASFV15-32 клапан предохранительный угловой", "kz": "ASFV15-32 бұрыштық сақтандыру клапаны", "en": "ASFV15-32 angle safety valve"},
+    {"file": "Запорная арматура\\Аммиак\\FIAY15-80-D фильтр проходной.gsm", "sec": "Valves", "ru": "FIAY15-80-D фильтр проходной", "kz": "FIAY15-80-D өтпелі сүзгі", "en": "FIAY15-80-D straight filter"},
+    {"file": "Запорная арматура\\Аммиак\\FOV-D клапан перепускной.gsm", "sec": "Valves", "ru": "FOV-D клапан перепускной", "kz": "FOV-D өткізу клапаны", "en": "FOV-D bypass valve"},
+    {"file": "Запорная арматура\\Аммиак\\ICF 20-2-121H (25 D) клапан-регулятор Danfoss.gsm", "sec": "Valves", "ru": "ICF 20-2-121H клапан-регулятор (Danfoss)", "kz": "ICF 20-2-121H реттегіш клапан (Danfoss)", "en": "ICF 20-2-121H valve station (Danfoss)"},
+    {"file": "Запорная арматура\\Аммиак\\RRT15-80SS-D клапан регулирующий угловой.gsm", "sec": "Valves", "ru": "RRT15-80SS-D клапан регулирующий угловой", "kz": "RRT15-80SS-D бұрыштық реттеу клапаны", "en": "RRT15-80SS-D angle regulating valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVT10-R1-2B вентиль манометровый проходной.gsm", "sec": "Valves", "ru": "RVT10-R1-2B вентиль манометровый проходной", "kz": "RVT10-R1-2B өтпелі манометр вентилі", "en": "RVT10-R1-2B straight gauge valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVY10-R1-2B вентиль манометровый угловой.gsm", "sec": "Valves", "ru": "RVY10-R1-2B вентиль манометровый угловой", "kz": "RVY10-R1-2B бұрыштық манометр вентилі", "en": "RVY10-R1-2B angle gauge valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVT4-10 клапан малый AMG01-24.gsm", "sec": "Valves", "ru": "RVT4-10 клапан малый", "kz": "RVT4-10 шағын клапан", "en": "RVT4-10 small valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVT15-80-D клапан запорный угловой.gsm", "sec": "Valves", "ru": "RVT15-80-D клапан запорный угловой", "kz": "RVT15-80-D бұрыштық бекіту клапаны", "en": "RVT15-80-D angle stop valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVT100-400-D клапан запорный угловой.gsm", "sec": "Valves", "ru": "RVT100-400-D клапан запорный угловой", "kz": "RVT100-400-D бұрыштық бекіту клапаны", "en": "RVT100-400-D angle stop valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVY15-80-D клапан запорный проходной.gsm", "sec": "Valves", "ru": "RVY15-80-D клапан запорный проходной", "kz": "RVY15-80-D өтпелі бекіту клапаны", "en": "RVY15-80-D straight stop valve"},
+    {"file": "Запорная арматура\\Аммиак\\RVY100-450D клапан запорный проходной .gsm", "sec": "Valves", "ru": "RVY100-450D клапан запорный проходной", "kz": "RVY100-450D өтпелі бекіту клапаны", "en": "RVY100-450D straight stop valve"},
+    {"file": "Запорная арматура\\Аммиак\\VCY15-80-D клапан запорно-обратный.gsm", "sec": "Valves", "ru": "VCY15-80-D клапан запорно-обратный", "kz": "VCY15-80-D бекіту-кері клапаны", "en": "VCY15-80-D stop-check valve"},
+    {"file": "Запорная арматура\\Пар\\DP17 клапан редукционный.gsm", "sec": "Valves", "ru": "DP17 клапан редукционный (пар)", "kz": "DP17 редукциялық клапан (бу)", "en": "DP17 pressure reducing valve (steam)"},
+    {"file": "Запорная арматура\\Пар\\Сепаратор.gsm", "sec": "Valves", "ru": "Сепаратор пара", "kz": "Бу сепараторы", "en": "Steam separator"},
+    {"file": "Запорная арматура\\Пар\\Фильтр Y_strainer.gsm", "sec": "Valves", "ru": "Фильтр Y-образный", "kz": "Y-тәрізді сүзгі", "en": "Y-strainer"},
+
+    {"file": "Выноски\\CallOutOm.gsm", "sec": "Labels", "ru": "Выноска узла (CallOut)", "kz": "Түйін белгісі (CallOut)", "en": "Detail callout"},
+    {"file": "Выноски\\CallOutOm_Label.gsm", "sec": "Labels", "ru": "Выноска-метка (CallOut Label)", "kz": "Белгі-жазба (CallOut Label)", "en": "Callout label"},
+    {"file": "Выноски\\PID элемент.gsm", "sec": "Labels", "ru": "Элемент P&ID", "kz": "P&ID элементі", "en": "P&ID element"},
+
+    {"file": "Оборудование\\Емкость рассола.gsm", "sec": "Equip", "ru": "Ёмкость рассола", "kz": "Тұздық ыдысы", "en": "Brine tank"},
+    {"file": "Оборудование\\Испаритель кожухотрубный.gsm", "sec": "Equip", "ru": "Испаритель кожухотрубный", "kz": "Қаптама-құбырлы буландырғыш", "en": "Shell-and-tube evaporator"}
+  ]
+}
