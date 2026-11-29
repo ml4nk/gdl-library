@@ -2,11 +2,9 @@
 
 **RU.** Бесплатные параметрические GDL-объекты для Archicad 26+: опоры трубопроводов и узлы КМ, армирование КЖ, ливневые лотки, трубопроводная арматура, оборудование. Автор — [ml4nk.asia](https://ml4nk.asia).
 
-**KZ.** Archicad 26+ үшін тегін параметрлік GDL-нысандар: құбыр тіректері мен КМ түйіндері, КЖ арматурасы, нөсер науалары, құбыр арматурасы, жабдық. Авторы — [ml4nk.asia](https://ml4nk.asia).
-
 **EN.** Free parametric GDL objects for Archicad 26+: pipe supports and steel details, RC reinforcement, drainage channels, pipe valves, equipment. Author — [ml4nk.asia](https://ml4nk.asia).
 
-## Скачать · Жүктеу · Download
+## Скачать · Download
 
 | Комплект / Package | Ссылка / Link |
 |---|---|
@@ -22,9 +20,9 @@
 Отдельный объект — ссылка в таблице ниже. Архив распакуйте и подключите папку в *Диспетчере библиотек* Archicad.
 Single object — link in the table below. Unzip the archive and add the folder in Archicad *Library Manager*.
 
-## Объекты · Нысандар · Objects
+## Объекты · Objects
 
-### Металлоконструкции, опоры трубопроводов · Металл конструкциялары, құбыр тіректері · Steel structures, pipe supports
+### Металлоконструкции, опоры трубопроводов · Steel structures, pipe supports
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
@@ -39,7 +37,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 | Маркировка сборки | Assembly mark |  | kb_mep_filter, gdl_bibl | [Маркировка сборки v2.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9A%D0%9C/%D0%9C%D0%B0%D1%80%D0%BA%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B8%20v2.gsm) |
 | Макрос kb_mep_filter (нужен объектам КМ) | kb_mep_filter macro (used by KM objects) | macro |  | [kb_mep_filter.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9A%D0%9C/_%D0%9F%D0%9C%D0%92/kb_mep_filter.gsm) |
 
-### Железобетон · Темірбетон · Reinforced concrete
+### Железобетон · Reinforced concrete
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
@@ -52,7 +50,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 | Массив арматурных стержней | Rebar array |  |  | [Массив стержней v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9A%D0%96/%D0%9C%D0%B0%D1%81%D1%81%D0%B8%D0%B2%20%D1%81%D1%82%D0%B5%D1%80%D0%B6%D0%BD%D0%B5%D0%B9%20v1.gsm) |
 | Бетон (объём в спецификацию) | Concrete (volume for schedule) |  |  | [Бетон v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9A%D0%96/%D0%91%D0%B5%D1%82%D0%BE%D0%BD%20v1.gsm) |
 
-### Водоотвод (ливневые лотки) · Су бұру (нөсер науалары) · Drainage (storm channels)
+### Водоотвод (ливневые лотки) · Drainage (storm channels)
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
@@ -61,13 +59,13 @@ Single object — link in the table below. Unzip the archive and add the folder 
 | Пескоуловитель (приёмник) лотка | Channel catch basin |  |  | [Приемник лотка v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%92%D0%9A/%D0%9B%D0%BE%D1%82%D0%BA%D0%B8%20%D0%BB%D0%B8%D0%B2%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA%20%D0%BB%D0%BE%D1%82%D0%BA%D0%B0%20v1.gsm) |
 | Проставка лотка | Channel spacer |  |  | [Проставка лотка v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%92%D0%9A/%D0%9B%D0%BE%D1%82%D0%BA%D0%B8%20%D0%BB%D0%B8%D0%B2%D0%BD%D0%B5%D0%B2%D1%8B%D0%B5/%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0%20%D0%BB%D0%BE%D1%82%D0%BA%D0%B0%20v1.gsm) |
 
-### Архитектура · Сәулет · Architecture
+### Архитектура · Architecture
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
 | Сэндвич-панели (ряд) | Sandwich panels (row) | beta |  | [Сэндвич-панель v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%A1%D1%8D%D0%BD%D0%B4%D0%B2%D0%B8%D1%87-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%20v1.gsm) |
 
-### Трубопроводная арматура (аммиак, пар) · Құбыр арматурасы (аммиак, бу) · Pipe valves (ammonia, steam)
+### Трубопроводная арматура (аммиак, пар) · Pipe valves (ammonia, steam)
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
@@ -90,7 +88,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 | Сепаратор пара | Steam separator |  |  | [Сепаратор.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B0%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%B0/%D0%9F%D0%B0%D1%80/%D0%A1%D0%B5%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D1%80.gsm) |
 | Фильтр Y-образный | Y-strainer |  |  | [Фильтр Y_strainer.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BD%D0%B0%D1%8F%20%D0%B0%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%B0/%D0%9F%D0%B0%D1%80/%D0%A4%D0%B8%D0%BB%D1%8C%D1%82%D1%80%20Y_strainer.gsm) |
 
-### Выноски и обозначения · Белгілер мен таңбалар · Labels and annotations
+### Выноски и обозначения · Labels and annotations
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
@@ -98,7 +96,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 | Выноска-метка (CallOut Label) | Callout label |  |  | [CallOutOm_Label.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%92%D1%8B%D0%BD%D0%BE%D1%81%D0%BA%D0%B8/CallOutOm_Label.gsm) |
 | Элемент P&ID | P&ID element |  |  | [PID элемент.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%92%D1%8B%D0%BD%D0%BE%D1%81%D0%BA%D0%B8/PID%20%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82.gsm) |
 
-### Оборудование · Жабдық · Equipment
+### Оборудование · Equipment
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
@@ -112,15 +110,13 @@ Single object — link in the table below. Unzip the archive and add the folder 
 - Объекты КМ используют макрос `kb_mep_filter` — он есть в комплекте (`КМ/_ПМВ`). / KM objects use the included `kb_mep_filter` macro.
 - Фасонка, Профиль универсальный и Маркировка сборки вызывают макросы библиотеки [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl) — подключите её отдельно. / These objects call macros from [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl); install it separately.
 
-## Отказ от ответственности · Жауапкершіліктен бас тарту · Disclaimer
+## Отказ от ответственности · Disclaimer
 
 **RU.** Объекты предоставляются «как есть», без каких-либо гарантий. Они помогают моделировать и оформлять чертежи, но не заменяют расчёт и проверку по действующим нормам. Ответственность за проектные решения несёт проектировщик.
 
-**KZ.** Нысандар «сол күйінде», ешқандай кепілдіксіз беріледі. Олар модельдеуге және сызбаларды рәсімдеуге көмектеседі, бірақ қолданыстағы нормалар бойынша есептеу мен тексеруді алмастырмайды. Жобалық шешімдер үшін жобалаушы жауап береді.
-
 **EN.** The objects are provided "as is", without warranty of any kind. They help with modelling and drawings but do not replace design calculations and code checks. The designer is responsible for all design decisions.
 
-## Лицензия · Лицензия · License
+## Лицензия · License
 
 [CC BY 4.0](LICENSE) — можно использовать, в том числе в коммерческих проектах, изменять и распространять с указанием автора: **ml4nk.asia**.
 Free to use (including commercial projects), modify and share with attribution: **ml4nk.asia**.

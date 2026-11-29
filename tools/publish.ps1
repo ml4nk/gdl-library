@@ -43,7 +43,7 @@ $rows = New-Object System.Collections.Generic.List[string]
 foreach ($k in $secKeys) {
     $s = $m.sections.$k
     $rows.Add("")
-    $rows.Add("### $($s.ru) · $($s.kz) · $($s.en)")
+    $rows.Add("### $($s.ru) · $($s.en)")
     $rows.Add("")
     $rows.Add("| Объект | Object | Статус | Нужно / Requires | .gsm |")
     $rows.Add("|---|---|---|---|---|")
