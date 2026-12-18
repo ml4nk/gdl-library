@@ -64,6 +64,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
 | Сэндвич-панели (ряд) | Sandwich panels (row) | beta |  | [Сэндвич-панель v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%A1%D1%8D%D0%BD%D0%B4%D0%B2%D0%B8%D1%87-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%20v1.gsm) |
+| Лифт гидравлический (шахта, платформа, механизмы) | Hydraulic lift (shaft, platform, mechanisms) | beta |  | [Лифт гидравлический v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%9B%D0%B8%D1%84%D1%82%20%D0%B3%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20v1.gsm) |
 
 ### Трубопроводная арматура (аммиак, пар) · Pipe valves (ammonia, steam)
 
@@ -100,8 +101,8 @@ Single object — link in the table below. Unzip the archive and add the folder 
 
 | Объект | Object | Статус | Нужно / Requires | .gsm |
 |---|---|---|---|---|
-| Ёмкость рассола | Brine tank |  |  | [Емкость рассола.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%95%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D1%80%D0%B0%D1%81%D1%81%D0%BE%D0%BB%D0%B0.gsm) |
-| Испаритель кожухотрубный | Shell-and-tube evaporator |  |  | [Испаритель кожухотрубный.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%98%D1%81%D0%BF%D0%B0%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BA%D0%BE%D0%B6%D1%83%D1%85%D0%BE%D1%82%D1%80%D1%83%D0%B1%D0%BD%D1%8B%D0%B9.gsm) |
+| Ёмкость | Tank |  |  | [Емкость.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%95%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C.gsm) |
+| Кожухотрубный теплообменник | Shell-and-tube heat exchanger |  |  | [Кожухотрубный теплообменник.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%9A%D0%BE%D0%B6%D1%83%D1%85%D0%BE%D1%82%D1%80%D1%83%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA.gsm) |
 
 **beta** — в Archicad проверено не полностью / not fully tested in Archicad.
 

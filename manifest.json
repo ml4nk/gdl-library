@@ -1,5 +1,5 @@
 {
-  "source_root": "C:\\Users\\drid\\YandexDisk\\Claude\\GDL\\Объекты GSM на GDL",
+  "source_root": "C:\\Users\\drid\\YandexDisk\\AI\\Claude\\GDL\\Объекты GSM на GDL",
   "repo": "ml4nk/gdl-library",
   "archicad": "26+",
   "sections": {
@@ -42,6 +42,7 @@
     {"file": "ВК\\Лотки ливневые\\Проставка лотка v1.gsm", "sec": "VK", "ru": "Проставка лотка", "en": "Channel spacer"},
 
     {"file": "АР\\Сэндвич-панель v1.gsm", "sec": "AR", "ru": "Сэндвич-панели (ряд)", "en": "Sandwich panels (row)", "status": "beta"},
+    {"file": "АР\\Лифт гидравлический v1.gsm", "sec": "AR", "ru": "Лифт гидравлический (шахта, платформа, механизмы)", "en": "Hydraulic lift (shaft, platform, mechanisms)", "status": "beta"},
 
     {"file": "Запорная арматура\\Аммиак\\AEVRA клапан соленоидный.gsm", "sec": "Valves", "ru": "AEVRA клапан соленоидный", "en": "AEVRA solenoid valve"},
     {"file": "Запорная арматура\\Аммиак\\AMLX клапан соленоидный двухступенчатый.gsm", "sec": "Valves", "ru": "AMLX клапан соленоидный двухступенчатый", "en": "AMLX two-step solenoid valve"},
@@ -66,7 +67,7 @@
     {"file": "Выноски\\CallOutOm_Label.gsm", "sec": "Labels", "ru": "Выноска-метка (CallOut Label)", "en": "Callout label"},
     {"file": "Выноски\\PID элемент.gsm", "sec": "Labels", "ru": "Элемент P&ID", "en": "P&ID element"},
 
-    {"file": "Оборудование\\Емкость рассола.gsm", "sec": "Equip", "ru": "Ёмкость рассола", "en": "Brine tank"},
-    {"file": "Оборудование\\Испаритель кожухотрубный.gsm", "sec": "Equip", "ru": "Испаритель кожухотрубный", "en": "Shell-and-tube evaporator"}
+    {"file": "Оборудование\\Емкость.gsm", "sec": "Equip", "ru": "Ёмкость", "en": "Tank"},
+    {"file": "Оборудование\\Кожухотрубный теплообменник.gsm", "sec": "Equip", "ru": "Кожухотрубный теплообменник", "en": "Shell-and-tube heat exchanger"}
   ]
 }
