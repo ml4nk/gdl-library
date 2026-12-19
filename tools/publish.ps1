@@ -34,6 +34,19 @@ function Get-RawUrl([string]$rel) {
     $parts = ($rel -replace '\\','/').Split('/') | ForEach-Object { [Uri]::EscapeDataString($_) }
     "https://github.com/$($m.repo)/raw/main/objects/" + ($parts -join '/')
 }
+# previews: WebP rendered for the site (calc/static/calc/gdl_img, name = sha1(path with '/')[0..9]); copied to previews/
+$imgSrc = 'C:\Users\drid\YandexDisk\AI\Claude\Расчеты\Онлайн\calc\static\calc\gdl_img'
+$prevDir = Join-Path $repo 'previews'
+if (Test-Path $prevDir) { Remove-Item $prevDir -Recurse -Force }
+$sha1 = [Security.Cryptography.SHA1]::Create(); $prevCount = 0
+function Get-Preview([string]$rel) {
+    $h = (($sha1.ComputeHash($utf8.GetBytes(($rel -replace '\\','/'))) | ForEach-Object { $_.ToString('x2') }) -join '').Substring(0,10)
+    $f = "$imgSrc\gdl_$h.webp"
+    if (-not (Test-Path -LiteralPath $f)) { return '' }
+    New-Item -ItemType Directory -Force $prevDir | Out-Null
+    Copy-Item -LiteralPath $f -Destination "$prevDir\gdl_$h.webp"; $script:prevCount++
+    "<img src=`"previews/gdl_$h.webp`" width=`"96`">"
+}
 $secKeys = @($m.sections.PSObject.Properties.Name)
 $pk = foreach ($k in $secKeys) {
     $s = $m.sections.$k
@@ -45,22 +58,23 @@ foreach ($k in $secKeys) {
     $rows.Add("")
     $rows.Add("### $($s.ru) · $($s.en)")
     $rows.Add("")
-    $rows.Add("| Объект | Object | Статус | Нужно / Requires | .gsm |")
-    $rows.Add("|---|---|---|---|---|")
+    $rows.Add("| Вид | Объект | Object | Статус | Нужно / Requires | .gsm |")
+    $rows.Add("|---|---|---|---|---|---|")
     foreach ($o in ($m.objects | Where-Object { $_.sec -eq $k })) {
         $st = if ($o.status) { $o.status } elseif ($o.macro) { 'macro' } else { '' }
         $rq = if ($o.req) { ($o.req | ForEach-Object { $_ }) -join ', ' } else { '' }
         $name = Split-Path $o.file -Leaf
-        $rows.Add("| $($o.ru) | $($o.en) | $st | $rq | [$name]($(Get-RawUrl $o.file)) |")
+        $pv = Get-Preview $o.file
+        $rows.Add("| $pv | $($o.ru) | $($o.en) | $st | $rq | [$name]($(Get-RawUrl $o.file)) |")
     }
 }
 $head = [IO.File]::ReadAllText("$repo\tools\readme_head.md", $utf8)
 $readme = $head.Replace('{{PACKAGES}}', ($pk -join "`n")).Replace('{{TABLE}}', ($rows -join "`n").Trim())
 [IO.File]::WriteAllText("$repo\README.md", $readme, $utf8)
-Write-Host 'README.md written'
+Write-Host "README.md written, previews: $prevCount"
 # site ml4nk reads the same manifest (pages/gdl_manifest.json); deploy the site separately
 $site = 'C:\Users\drid\YandexDisk\AI\Claude\Расчеты\Онлайн\pages'
-if (Test-Path -LiteralPath $site) { Copy-Item "$repo\manifest.json" (Join-Path $site 'gdl_manifest.json'); Write-Host 'manifest -> site' }
+if (-not $DryRun -and (Test-Path -LiteralPath $site)) { Copy-Item "$repo\manifest.json" (Join-Path $site 'gdl_manifest.json'); Write-Host 'manifest -> site' }
 
 # 3. zips (UTF-8 entry names; one root folder so the archive opens as a library)
 if (Test-Path $dist) { Remove-Item $dist -Recurse -Force }
