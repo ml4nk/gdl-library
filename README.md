@@ -66,7 +66,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 |---|---|---|---|---|---|
 | <img src="previews/gdl_092ccc3cb9.webp" width="96"> | Сэндвич-панели (ряд) | Sandwich panels (row) | beta |  | [Сэндвич-панель v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%A1%D1%8D%D0%BD%D0%B4%D0%B2%D0%B8%D1%87-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%20v1.gsm) |
 |  | Лифт гидравлический (шахта, платформа, механизмы) | Hydraulic lift (shaft, platform, mechanisms) | beta |  | [Лифт гидравлический v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%9B%D0%B8%D1%84%D1%82%20%D0%B3%D0%B8%D0%B4%D1%80%D0%B0%D0%B2%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20v1.gsm) |
-|  | Сетка осей (план, маркеры, размерные цепочки) | Grid axes (plan, markers, dimension chains) | beta |  | [Сетка осей v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%A1%D0%B5%D1%82%D0%BA%D0%B0%20%D0%BE%D1%81%D0%B5%D0%B9%20v1.gsm) |
+| <img src="previews/gdl_9208a002d0.webp" width="96"> | Сетка осей (план, маркеры, размерные цепочки) | Grid axes (plan, markers, dimension chains) | beta |  | [Сетка осей v1.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%90%D0%A0/%D0%A1%D0%B5%D1%82%D0%BA%D0%B0%20%D0%BE%D1%81%D0%B5%D0%B9%20v1.gsm) |
 
 ### Трубопроводная арматура (аммиак, пар) · Pipe valves (ammonia, steam)
 
