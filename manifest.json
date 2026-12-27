@@ -25,6 +25,7 @@
     {"file": "КМ\\Фасонка v2.gsm", "sec": "KM", "ru": "Фасонка (редактируемый контур)", "en": "Gusset plate (editable outline)", "req": ["kb_mep_filter", "gdl_bibl"]},
     {"file": "КМ\\Профиль универсальный v2.gsm", "sec": "KM", "ru": "Профиль универсальный (сортамент, двутавр переменного сечения)", "en": "Universal steel section (incl. tapered I-beam)", "req": ["kb_mep_filter", "gdl_bibl"], "status": "beta"},
     {"file": "КМ\\Маркировка сборки v2.gsm", "sec": "KM", "ru": "Маркировка сборки", "en": "Assembly mark", "req": ["kb_mep_filter", "gdl_bibl"]},
+    {"file": "КМ\\Крепление прогона v1.gsm", "sec": "KM", "ru": "Крепление прогона (7 типов)", "en": "Purlin connection (7 types)", "req": ["kb_mep_filter"], "status": "beta"},
     {"file": "КМ\\_ПМВ\\kb_mep_filter.gsm", "sec": "KM", "ru": "Макрос kb_mep_filter (нужен объектам КМ)", "en": "kb_mep_filter macro (used by KM objects)", "macro": true},
 
     {"file": "КЖ\\Балка монолитная v1.gsm", "sec": "KZh", "ru": "Балка монолитная с армированием", "en": "Cast-in-place beam with reinforcement"},
@@ -43,6 +44,7 @@
 
     {"file": "АР\\Сэндвич-панель v1.gsm", "sec": "AR", "ru": "Сэндвич-панели (ряд)", "en": "Sandwich panels (row)", "status": "beta"},
     {"file": "АР\\Лифт гидравлический v1.gsm", "sec": "AR", "ru": "Лифт гидравлический (шахта, платформа, механизмы)", "en": "Hydraulic lift (shaft, platform, mechanisms)", "status": "beta"},
+    {"file": "АР\\Сетка осей v1.gsm", "sec": "AR", "ru": "Сетка осей (план, маркеры, размерные цепочки)", "en": "Grid axes (plan, markers, dimension chains)", "status": "beta"},
 
     {"file": "Запорная арматура\\Аммиак\\AEVRA клапан соленоидный.gsm", "sec": "Valves", "ru": "AEVRA клапан соленоидный", "en": "AEVRA solenoid valve"},
     {"file": "Запорная арматура\\Аммиак\\AMLX клапан соленоидный двухступенчатый.gsm", "sec": "Valves", "ru": "AMLX клапан соленоидный двухступенчатый", "en": "AMLX two-step solenoid valve"},

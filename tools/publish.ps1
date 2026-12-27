@@ -105,7 +105,7 @@ try {
     $changes = git status --porcelain
     if ($changes) {
         $msgFile = Join-Path $env:TEMP 'gdl-library-commit.txt'
-        [IO.File]::WriteAllText($msgFile, "Release $Tag`n`nObjects: $($m.objects.Count)`n`nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`n", $utf8)
+        [IO.File]::WriteAllText($msgFile, "Release $Tag`n`nObjects: $($m.objects.Count)`n`nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>`n", $utf8)
         git commit -q -F $msgFile
         Remove-Item $msgFile
     } else { Write-Host 'No changes to commit' }
