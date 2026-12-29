@@ -63,6 +63,7 @@
     {"file": "Запорная арматура\\Аммиак\\RVY100-450D клапан запорный проходной .gsm", "sec": "Valves", "ru": "RVY100-450D клапан запорный проходной", "en": "RVY100-450D straight stop valve"},
     {"file": "Запорная арматура\\Аммиак\\VCY15-80-D клапан запорно-обратный.gsm", "sec": "Valves", "ru": "VCY15-80-D клапан запорно-обратный", "en": "VCY15-80-D stop-check valve"},
     {"file": "Запорная арматура\\Аммиак\\LST15-32 клапан запорный трёхходовой.gsm", "sec": "Valves", "ru": "LST15-32 клапан запорный трёхходовой", "en": "LST15-32 three-way stop valve", "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\AICM20-150 клапан с электроприводом.gsm", "sec": "Valves", "ru": "AICM20-150 клапан с электроприводом", "en": "AICM20-150 motorized valve", "status": "beta"},
     {"file": "Запорная арматура\\Аммиак\\RCT15-80SS-D клапан обратный угловой.gsm", "sec": "Valves", "ru": "RCT15-80SS-D клапан обратный угловой", "en": "RCT15-80SS-D angle check valve", "status": "beta"},
     {"file": "Запорная арматура\\Аммиак\\RCY15-80SS-D клапан обратный проходной.gsm", "sec": "Valves", "ru": "RCY15-80SS-D клапан обратный проходной", "en": "RCY15-80SS-D straight check valve", "status": "beta"},
     {"file": "Запорная арматура\\Аммиак\\RRY15-80-D клапан регулирующий проходной.gsm", "sec": "Valves", "ru": "RRY15-80-D клапан регулирующий проходной", "en": "RRY15-80-D straight regulating valve", "status": "beta"},
