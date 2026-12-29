@@ -25,7 +25,7 @@
     {"file": "КМ\\Фасонка v2.gsm", "sec": "KM", "ru": "Фасонка (редактируемый контур)", "en": "Gusset plate (editable outline)", "req": ["kb_mep_filter", "gdl_bibl"]},
     {"file": "КМ\\Профиль универсальный v2.gsm", "sec": "KM", "ru": "Профиль универсальный (сортамент, двутавр переменного сечения)", "en": "Universal steel section (incl. tapered I-beam)", "req": ["kb_mep_filter", "gdl_bibl"], "status": "beta"},
     {"file": "КМ\\Маркировка сборки v2.gsm", "sec": "KM", "ru": "Маркировка сборки", "en": "Assembly mark", "req": ["kb_mep_filter", "gdl_bibl"]},
-    {"file": "КМ\\Крепление прогона v1.gsm", "sec": "KM", "ru": "Крепление прогона (7 типов)", "en": "Purlin connection (7 types)", "req": ["kb_mep_filter"], "status": "beta"},
+    {"file": "КМ\\Крепление прогона v1.gsm", "sec": "KM", "ru": "Крепление прогона (7 типов)", "en": "Purlin connection (7 types)", "req": ["kb_mep_filter"]},
     {"file": "КМ\\_ПМВ\\kb_mep_filter.gsm", "sec": "KM", "ru": "Макрос kb_mep_filter (нужен объектам КМ)", "en": "kb_mep_filter macro (used by KM objects)", "macro": true},
 
     {"file": "КЖ\\Балка монолитная v1.gsm", "sec": "KZh", "ru": "Балка монолитная с армированием", "en": "Cast-in-place beam with reinforcement"},
@@ -33,6 +33,7 @@
     {"file": "КЖ\\Плита монолитная v1.gsm", "sec": "KZh", "ru": "Плита монолитная с армированием", "en": "Cast-in-place slab with reinforcement"},
     {"file": "КЖ\\Стена монолитная v1.gsm", "sec": "KZh", "ru": "Стена монолитная с армированием", "en": "Cast-in-place wall with reinforcement"},
     {"file": "КЖ\\Фундамент столбчатый v1.gsm", "sec": "KZh", "ru": "Фундамент столбчатый с армированием", "en": "Pad footing with reinforcement"},
+    {"file": "КЖ\\Лифтовой приямок v1.gsm", "sec": "KZh", "ru": "Лифтовой приямок монолитный с армированием", "en": "Cast-in-place elevator pit with reinforcement", "status": "beta"},
     {"file": "КЖ\\Гнутый стержень v1.gsm", "sec": "KZh", "ru": "Гнутый арматурный стержень (нахлёст по СП 63)", "en": "Bent rebar (lap per SP 63)"},
     {"file": "КЖ\\Массив стержней v1.gsm", "sec": "KZh", "ru": "Массив арматурных стержней", "en": "Rebar array"},
     {"file": "КЖ\\Бетон v1.gsm", "sec": "KZh", "ru": "Бетон (объём в спецификацию)", "en": "Concrete (volume for schedule)"},
