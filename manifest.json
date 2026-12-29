@@ -33,7 +33,7 @@
     {"file": "КЖ\\Плита монолитная v1.gsm", "sec": "KZh", "ru": "Плита монолитная с армированием", "en": "Cast-in-place slab with reinforcement"},
     {"file": "КЖ\\Стена монолитная v1.gsm", "sec": "KZh", "ru": "Стена монолитная с армированием", "en": "Cast-in-place wall with reinforcement"},
     {"file": "КЖ\\Фундамент столбчатый v1.gsm", "sec": "KZh", "ru": "Фундамент столбчатый с армированием", "en": "Pad footing with reinforcement"},
-    {"file": "КЖ\\Лифтовой приямок v1.gsm", "sec": "KZh", "ru": "Лифтовой приямок монолитный с армированием", "en": "Cast-in-place elevator pit with reinforcement", "status": "beta"},
+    {"file": "КЖ\\Лифтовой приямок v1.gsm", "sec": "KZh", "ru": "Лифтовой приямок монолитный с армированием", "en": "Cast-in-place elevator pit with reinforcement"},
     {"file": "КЖ\\Гнутый стержень v1.gsm", "sec": "KZh", "ru": "Гнутый арматурный стержень (нахлёст по СП 63)", "en": "Bent rebar (lap per SP 63)"},
     {"file": "КЖ\\Массив стержней v1.gsm", "sec": "KZh", "ru": "Массив арматурных стержней", "en": "Rebar array"},
     {"file": "КЖ\\Бетон v1.gsm", "sec": "KZh", "ru": "Бетон (объём в спецификацию)", "en": "Concrete (volume for schedule)"},
