@@ -44,7 +44,7 @@
     {"file": "ВК\\Лотки ливневые\\Проставка лотка v1.gsm", "sec": "VK", "ru": "Проставка лотка", "en": "Channel spacer"},
 
     {"file": "АР\\Сэндвич-панель v1.gsm", "sec": "AR", "ru": "Сэндвич-панели (ряд)", "en": "Sandwich panels (row)", "status": "beta"},
-    {"file": "АР\\Лифт гидравлический v1.gsm", "sec": "AR", "ru": "Лифт гидравлический (шахта, платформа, механизмы)", "en": "Hydraulic lift (shaft, platform, mechanisms)", "status": "beta"},
+    {"file": "АР\\Лифт гидравлический v1.gsm", "sec": "AR", "ru": "Лифт гидравлический (шахта, платформа, механизмы)", "en": "Hydraulic lift (shaft, platform, mechanisms)"},
     {"file": "АР\\Сетка осей v1.gsm", "sec": "AR", "ru": "Сетка осей (план, маркеры, размерные цепочки)", "en": "Grid axes (plan, markers, dimension chains)", "status": "beta"},
 
     {"file": "Запорная арматура\\Аммиак\\AEVRA клапан соленоидный.gsm", "sec": "Valves", "ru": "AEVRA клапан соленоидный", "en": "AEVRA solenoid valve"},
