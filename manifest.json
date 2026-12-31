@@ -104,6 +104,9 @@
     {"file": "Запорная арматура\\Пар\\MEP\\Сепаратор MEP v1.gsm", "sec": "Valves", "ru": "Сепаратор пара — врезка в трубу MEP", "en": "Steam separator — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
     {"file": "Запорная арматура\\Пар\\MEP\\Фильтр Y_strainer MEP v1.gsm", "sec": "Valves", "ru": "Фильтр Y-образный — врезка в трубу MEP", "en": "Y-strainer — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
     {"file": "Запорная арматура\\Общая\\MEP\\Заглушка MEP v1.gsm", "sec": "Valves", "ru": "Заглушка эллиптическая / фланцевая — врезка в трубу MEP", "en": "Pipe cap, elliptical / blind flange — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Общая\\MEP\\Затвор дисковый с электроприводом MEP v1.gsm", "sec": "Valves", "ru": "Затвор дисковый с электроприводом — врезка в трубу MEP", "en": "Butterfly valve with electric actuator — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Общая\\MEP\\Затвор дисковый фланцевый MEP v1.gsm", "sec": "Valves", "ru": "Затвор дисковый фланцевый — врезка в трубу MEP", "en": "Flanged butterfly valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Общая\\MEP\\Фильтр сетчатый фланцевый MEP v1.gsm", "sec": "Valves", "ru": "Фильтр сетчатый фланцевый — врезка в трубу MEP", "en": "Flanged strainer — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
 
     {"file": "Оборудование\\Емкость.gsm", "sec": "Equip", "ru": "Ёмкость", "en": "Tank"},
     {"file": "Оборудование\\Кожухотрубный теплообменник.gsm", "sec": "Equip", "ru": "Кожухотрубный теплообменник", "en": "Shell-and-tube heat exchanger"},
