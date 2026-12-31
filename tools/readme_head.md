@@ -24,7 +24,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 
 - Объекты КМ используют макрос `kb_mep_filter` — он есть в комплекте (`КМ/_ПМВ`). / KM objects use the included `kb_mep_filter` macro.
 - Фасонка, Профиль универсальный и Маркировка сборки вызывают макросы библиотеки [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl) — подключите её отдельно. / These objects call macros from [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl); install it separately.
-- Врезки MEP (папки `MEP`) и Насос консольный вызывают макросы библиотеки MEP kuvbur (`mep24`, [kuvbur.org](https://kuvbur.org)); в комплект они не входят, без них объекты не работают. / MEP in-line fittings (`MEP` folders) and the end-suction pump call macros from the kuvbur MEP library (`mep24`); it is not included and the objects do not work without it.
+- Врезки MEP (папки `MEP`) вызывают макросы библиотеки MEP kuvbur (`mep24`, [kuvbur.org](https://kuvbur.org)); в комплект они не входят, без них объекты не работают. / MEP in-line fittings (`MEP` folders) call macros from the kuvbur MEP library (`mep24`); it is not included and the objects do not work without it.
 
 ## Отказ от ответственности · Disclaimer
 

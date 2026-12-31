@@ -142,7 +142,6 @@ Single object — link in the table below. Unzip the archive and add the folder 
 |---|---|---|---|---|---|
 |  | Ёмкость | Tank |  |  | [Емкость.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%95%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C.gsm) |
 |  | Кожухотрубный теплообменник | Shell-and-tube heat exchanger |  |  | [Кожухотрубный теплообменник.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%9A%D0%BE%D0%B6%D1%83%D1%85%D0%BE%D1%82%D1%80%D1%83%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%82%D0%B5%D0%BF%D0%BB%D0%BE%D0%BE%D0%B1%D0%BC%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA.gsm) |
-|  | Насос консольный на раме (MEP) | End-suction pump on base frame (MEP) | beta | kuvbur_mep | [Насос консольный.gsm](https://github.com/ml4nk/gdl-library/raw/main/objects/%D0%9E%D0%B1%D0%BE%D1%80%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5/%D0%9D%D0%B0%D1%81%D0%BE%D1%81%20%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9.gsm) |
 
 **beta** — в Archicad проверено не полностью / not fully tested in Archicad.
 
@@ -150,7 +149,7 @@ Single object — link in the table below. Unzip the archive and add the folder 
 
 - Объекты КМ используют макрос `kb_mep_filter` — он есть в комплекте (`КМ/_ПМВ`). / KM objects use the included `kb_mep_filter` macro.
 - Фасонка, Профиль универсальный и Маркировка сборки вызывают макросы библиотеки [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl) — подключите её отдельно. / These objects call macros from [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl); install it separately.
-- Врезки MEP (папки `MEP`) и Насос консольный вызывают макросы библиотеки MEP kuvbur (`mep24`, [kuvbur.org](https://kuvbur.org)); в комплект они не входят, без них объекты не работают. / MEP in-line fittings (`MEP` folders) and the end-suction pump call macros from the kuvbur MEP library (`mep24`); it is not included and the objects do not work without it.
+- Врезки MEP (папки `MEP`) вызывают макросы библиотеки MEP kuvbur (`mep24`, [kuvbur.org](https://kuvbur.org)); в комплект они не входят, без них объекты не работают. / MEP in-line fittings (`MEP` folders) call macros from the kuvbur MEP library (`mep24`); it is not included and the objects do not work without it.
 
 ## Отказ от ответственности · Disclaimer
 

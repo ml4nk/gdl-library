@@ -109,7 +109,6 @@
     {"file": "Запорная арматура\\Общая\\MEP\\Фильтр сетчатый фланцевый MEP v1.gsm", "sec": "Valves", "ru": "Фильтр сетчатый фланцевый — врезка в трубу MEP", "en": "Flanged strainer — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
 
     {"file": "Оборудование\\Емкость.gsm", "sec": "Equip", "ru": "Ёмкость", "en": "Tank"},
-    {"file": "Оборудование\\Кожухотрубный теплообменник.gsm", "sec": "Equip", "ru": "Кожухотрубный теплообменник", "en": "Shell-and-tube heat exchanger"},
-    {"file": "Оборудование\\Насос консольный.gsm", "sec": "Equip", "ru": "Насос консольный на раме (MEP)", "en": "End-suction pump on base frame (MEP)", "req": ["kuvbur_mep"], "status": "beta"}
+    {"file": "Оборудование\\Кожухотрубный теплообменник.gsm", "sec": "Equip", "ru": "Кожухотрубный теплообменник", "en": "Shell-and-tube heat exchanger"}
   ]
 }
