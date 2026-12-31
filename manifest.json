@@ -13,7 +13,8 @@
   },
   "requires": {
     "kb_mep_filter": {"ru": "макрос kb_mep_filter (входит в комплект, КМ\\_ПМВ)", "en": "kb_mep_filter macro (included, КМ\\_ПМВ)"},
-    "gdl_bibl": {"ru": "библиотека kuvbur/gdl_bibl (подключить отдельно)", "en": "kuvbur/gdl_bibl library (install separately)", "url": "https://github.com/kuvbur/gdl_bibl"}
+    "gdl_bibl": {"ru": "библиотека kuvbur/gdl_bibl (подключить отдельно)", "en": "kuvbur/gdl_bibl library (install separately)", "url": "https://github.com/kuvbur/gdl_bibl"},
+    "kuvbur_mep": {"ru": "макросы библиотеки MEP kuvbur (mep24, в комплект не входят)", "en": "kuvbur MEP library macros (mep24, not included)", "url": "https://kuvbur.org"}
   },
   "objects": [
     {"file": "КМ\\UniClamp_v2.1.gsm", "sec": "KM", "ru": "Опора трубопровода хомутовая UniClamp", "en": "UniClamp pipe clamp support", "req": ["kb_mep_filter"]},
@@ -77,7 +78,35 @@
     {"file": "Выноски\\CallOutOm_Label.gsm", "sec": "Labels", "ru": "Выноска-метка (CallOut Label)", "en": "Callout label"},
     {"file": "Выноски\\PID элемент.gsm", "sec": "Labels", "ru": "Элемент P&ID", "en": "P&ID element"},
 
+    {"file": "Запорная арматура\\Аммиак\\MEP\\AEVRA клапан соленоидный MEP v1.gsm", "sec": "Valves", "ru": "AEVRA клапан соленоидный — врезка в трубу MEP", "en": "AEVRA solenoid valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\AICM20-150 клапан с электроприводом MEP v1.gsm", "sec": "Valves", "ru": "AICM20-150 клапан с электроприводом — врезка в трубу MEP", "en": "AICM20-150 motorized valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\AMLX клапан соленоидный двухступенчатый MEP v1.gsm", "sec": "Valves", "ru": "AMLX клапан соленоидный двухступенчатый — врезка в трубу MEP", "en": "AMLX two-step solenoid valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\ASFV15-32 клапан предохранительный угловой v1.2 MEP v1.gsm", "sec": "Valves", "ru": "ASFV15-32 клапан предохранительный угловой — врезка в трубу MEP", "en": "ASFV15-32 angle safety valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\FIAY15-80-D фильтр проходной MEP v1.gsm", "sec": "Valves", "ru": "FIAY15-80-D фильтр проходной — врезка в трубу MEP", "en": "FIAY15-80-D straight filter — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\FOV-D клапан перепускной MEP v1.gsm", "sec": "Valves", "ru": "FOV-D клапан перепускной — врезка в трубу MEP", "en": "FOV-D bypass valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\ICF 20-2-121H (25 D) клапан-регулятор Danfoss MEP v1.gsm", "sec": "Valves", "ru": "ICF 20-2-121H клапан-регулятор (Danfoss) — врезка в трубу MEP", "en": "ICF 20-2-121H valve station (Danfoss) — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\LST15-32 клапан запорный трёхходовой MEP v1.gsm", "sec": "Valves", "ru": "LST15-32 клапан запорный трёхходовой — врезка в трубу MEP", "en": "LST15-32 three-way stop valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RCT15-80SS-D клапан обратный угловой MEP v1.gsm", "sec": "Valves", "ru": "RCT15-80SS-D клапан обратный угловой — врезка в трубу MEP", "en": "RCT15-80SS-D angle check valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RCY15-80SS-D клапан обратный проходной MEP v1.gsm", "sec": "Valves", "ru": "RCY15-80SS-D клапан обратный проходной — врезка в трубу MEP", "en": "RCY15-80SS-D straight check valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RRT15-80SS-D клапан регулирующий угловой MEP v1.gsm", "sec": "Valves", "ru": "RRT15-80SS-D клапан регулирующий угловой — врезка в трубу MEP", "en": "RRT15-80SS-D angle regulating valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RRY15-80-D клапан регулирующий проходной MEP v1.gsm", "sec": "Valves", "ru": "RRY15-80-D клапан регулирующий проходной — врезка в трубу MEP", "en": "RRY15-80-D straight regulating valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RSAS20-150 регулятор давления с соленоидом MEP v1.gsm", "sec": "Valves", "ru": "RSAS20-150 регулятор давления с соленоидом — врезка в трубу MEP", "en": "RSAS20-150 pressure regulator with solenoid — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVT100-400-D клапан запорный угловой MEP v1.gsm", "sec": "Valves", "ru": "RVT100-400-D клапан запорный угловой — врезка в трубу MEP", "en": "RVT100-400-D angle stop valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVT15-80-D клапан запорный угловой MEP v1.gsm", "sec": "Valves", "ru": "RVT15-80-D клапан запорный угловой — врезка в трубу MEP", "en": "RVT15-80-D angle stop valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVT4-10 клапан малый проходной AMG13-24 MEP v1.gsm", "sec": "Valves", "ru": "RVT4-10 клапан малый проходной (AMG13-24) — врезка в трубу MEP", "en": "RVT4-10 small straight valve (AMG13-24) — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVT4-10 клапан малый угловой AMG01-12 MEP v1.gsm", "sec": "Valves", "ru": "RVT4-10 клапан малый угловой (AMG01-12) — врезка в трубу MEP", "en": "RVT4-10 small angle valve (AMG01-12) — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVY10-R1-2B вентиль манометровый угловой MEP v1.gsm", "sec": "Valves", "ru": "RVY10-R1-2B вентиль манометровый угловой — врезка в трубу MEP", "en": "RVY10-R1-2B angle gauge valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVY100-450D клапан запорный проходной MEP v1.gsm", "sec": "Valves", "ru": "RVY100-450D клапан запорный проходной — врезка в трубу MEP", "en": "RVY100-450D straight stop valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\RVY15-80-D клапан запорный проходной MEP v1.gsm", "sec": "Valves", "ru": "RVY15-80-D клапан запорный проходной — врезка в трубу MEP", "en": "RVY15-80-D straight stop valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\VCY15-80-D клапан запорно-обратный MEP v1.gsm", "sec": "Valves", "ru": "VCY15-80-D клапан запорно-обратный — врезка в трубу MEP", "en": "VCY15-80-D stop-check valve — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Аммиак\\MEP\\Затвор AKEplus FL электропривод аммиак MEP v1.gsm", "sec": "Valves", "ru": "Затвор AKEplus FL с электроприводом (аммиак) — врезка в трубу MEP", "en": "AKEplus FL butterfly valve, electric actuator (ammonia) — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Пар\\MEP\\DP17 клапан редукционный MEP v1.gsm", "sec": "Valves", "ru": "DP17 клапан редукционный (пар) — врезка в трубу MEP", "en": "DP17 pressure reducing valve (steam) — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Пар\\MEP\\Сепаратор MEP v1.gsm", "sec": "Valves", "ru": "Сепаратор пара — врезка в трубу MEP", "en": "Steam separator — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Пар\\MEP\\Фильтр Y_strainer MEP v1.gsm", "sec": "Valves", "ru": "Фильтр Y-образный — врезка в трубу MEP", "en": "Y-strainer — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+    {"file": "Запорная арматура\\Общая\\MEP\\Заглушка MEP v1.gsm", "sec": "Valves", "ru": "Заглушка эллиптическая / фланцевая — врезка в трубу MEP", "en": "Pipe cap, elliptical / blind flange — MEP in-line fitting", "req": ["kuvbur_mep"], "status": "beta"},
+
     {"file": "Оборудование\\Емкость.gsm", "sec": "Equip", "ru": "Ёмкость", "en": "Tank"},
-    {"file": "Оборудование\\Кожухотрубный теплообменник.gsm", "sec": "Equip", "ru": "Кожухотрубный теплообменник", "en": "Shell-and-tube heat exchanger"}
+    {"file": "Оборудование\\Кожухотрубный теплообменник.gsm", "sec": "Equip", "ru": "Кожухотрубный теплообменник", "en": "Shell-and-tube heat exchanger"},
+    {"file": "Оборудование\\Насос консольный.gsm", "sec": "Equip", "ru": "Насос консольный на раме (MEP)", "en": "End-suction pump on base frame (MEP)", "req": ["kuvbur_mep"], "status": "beta"}
   ]
 }
