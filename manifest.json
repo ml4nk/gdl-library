@@ -27,9 +27,12 @@
     {"file": "КМ\\Профиль универсальный v2.gsm", "sec": "KM", "ru": "Профиль универсальный (сортамент, двутавр переменного сечения)", "en": "Universal steel section (incl. tapered I-beam)", "req": ["kb_mep_filter", "gdl_bibl"], "status": "beta"},
     {"file": "КМ\\Маркировка сборки v2.gsm", "sec": "KM", "ru": "Маркировка сборки", "en": "Assembly mark", "req": ["kb_mep_filter", "gdl_bibl"]},
     {"file": "КМ\\Крепление прогона v1.gsm", "sec": "KM", "ru": "Крепление прогона (7 типов)", "en": "Purlin connection (7 types)", "req": ["kb_mep_filter"]},
+    {"file": "КМ\\Балка к колонне v1.gsm", "sec": "KM", "ru": "Узел «балка к колонне» (6 типов)", "en": "Beam-to-column connection (6 types)", "req": ["kb_mep_filter"], "status": "beta"},
+    {"file": "КМ\\Балка к балке v1.gsm", "sec": "KM", "ru": "Узел «балка к балке» (ребро, два ребра, уголки)", "en": "Beam-to-beam connection (fin plate, double plates, angles)", "req": ["kb_mep_filter"], "status": "beta"},
     {"file": "КМ\\_ПМВ\\kb_mep_filter.gsm", "sec": "KM", "ru": "Макрос kb_mep_filter (нужен объектам КМ)", "en": "kb_mep_filter macro (used by KM objects)", "macro": true},
 
     {"file": "КЖ\\Балка монолитная v1.gsm", "sec": "KZh", "ru": "Балка монолитная с армированием", "en": "Cast-in-place beam with reinforcement"},
+    {"file": "КЖ\\Закладная деталь v1.gsm", "sec": "KZh", "ru": "Закладная деталь с анкерами", "en": "Embedded plate with anchors", "status": "beta"},
     {"file": "КЖ\\Колонна монолитная v1.gsm", "sec": "KZh", "ru": "Колонна монолитная с армированием", "en": "Cast-in-place column with reinforcement"},
     {"file": "КЖ\\Плита монолитная v1.gsm", "sec": "KZh", "ru": "Плита монолитная с армированием", "en": "Cast-in-place slab with reinforcement"},
     {"file": "КЖ\\Стена монолитная v1.gsm", "sec": "KZh", "ru": "Стена монолитная с армированием", "en": "Cast-in-place wall with reinforcement"},
