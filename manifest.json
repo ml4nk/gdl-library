@@ -13,8 +13,12 @@
   },
   "requires": {
     "kb_mep_filter": {"ru": "макрос kb_mep_filter (входит в комплект, КМ\\_ПМВ)", "en": "kb_mep_filter macro (included, КМ\\_ПМВ)"},
-    "gdl_bibl": {"ru": "библиотека kuvbur/gdl_bibl (подключить отдельно)", "en": "kuvbur/gdl_bibl library (install separately)", "url": "https://github.com/kuvbur/gdl_bibl"}
+    "ml_macros": {"ru": "макросы и сортамент (входят в комплект, Макросы\\ml)", "en": "macros and section tables (included, Макросы\\ml)"}
   },
+  "bundles": [
+    {"from": "C:\\Users\\drid\\YandexDisk\\AI\\Claude\\GDL\\Объекты GSM на GDL\\Макросы\\ml", "to": "Макросы\\ml", "sec": "KM"},
+    {"from": "C:\\Users\\drid\\YandexDisk\\AI\\Claude\\GDL\\Объекты GSM на GDL\\ПМВ", "to": "ПМВ", "sec": "*"}
+  ],
   "objects": [
     {"file": "КМ\\UniClamp_v2.1.gsm", "sec": "KM", "ru": "Опора трубопровода хомутовая UniClamp", "en": "UniClamp pipe clamp support", "req": ["kb_mep_filter"]},
     {"file": "КМ\\Хомут неподвижной опоры v2.gsm", "sec": "KM", "ru": "Хомут неподвижной опоры", "en": "Fixed support clamp", "req": ["kb_mep_filter"]},
@@ -22,9 +26,9 @@
     {"file": "КМ\\База колонны v1.gsm", "sec": "KM", "ru": "База колонны (9 типов, анкеры ГОСТ 24379.1)", "en": "Column base (9 types, GOST 24379.1 anchors)", "req": ["kb_mep_filter"]},
     {"file": "КМ\\Болт v1.gsm", "sec": "KM", "ru": "Болт с гайками и шайбами", "en": "Bolt with nuts and washers", "req": ["kb_mep_filter"]},
     {"file": "КМ\\Анкер параметрический.gsm", "sec": "KM", "ru": "Анкер фундаментный параметрический", "en": "Parametric foundation anchor", "req": ["kb_mep_filter"], "status": "beta"},
-    {"file": "КМ\\Фасонка v2.gsm", "sec": "KM", "ru": "Фасонка (редактируемый контур)", "en": "Gusset plate (editable outline)", "req": ["kb_mep_filter", "gdl_bibl"]},
-    {"file": "КМ\\Профиль универсальный v2.gsm", "sec": "KM", "ru": "Профиль универсальный (сортамент, двутавр переменного сечения)", "en": "Universal steel section (incl. tapered I-beam)", "req": ["kb_mep_filter", "gdl_bibl"], "status": "beta"},
-    {"file": "КМ\\Маркировка сборки v2.gsm", "sec": "KM", "ru": "Маркировка сборки", "en": "Assembly mark", "req": ["kb_mep_filter", "gdl_bibl"]},
+    {"file": "КМ\\Фасонка v2.gsm", "sec": "KM", "ru": "Фасонка (редактируемый контур)", "en": "Gusset plate (editable outline)", "req": ["kb_mep_filter", "ml_macros"]},
+    {"file": "КМ\\Профиль универсальный v2.gsm", "sec": "KM", "ru": "Профиль универсальный (сортамент, двутавр переменного сечения)", "en": "Universal steel section (incl. tapered I-beam)", "req": ["kb_mep_filter", "ml_macros"], "status": "beta"},
+    {"file": "КМ\\Маркировка сборки v2.gsm", "sec": "KM", "ru": "Маркировка сборки", "en": "Assembly mark", "req": ["kb_mep_filter", "ml_macros"]},
     {"file": "КМ\\Крепление прогона v1.gsm", "sec": "KM", "ru": "Крепление прогона (7 типов)", "en": "Purlin connection (7 types)", "req": ["kb_mep_filter"]},
     {"file": "КМ\\Балка к колонне v1.gsm", "sec": "KM", "ru": "Узел «балка к колонне» (6 типов)", "en": "Beam-to-column connection (6 types)", "req": ["kb_mep_filter"], "status": "beta"},
     {"file": "КМ\\Балка к балке v1.gsm", "sec": "KM", "ru": "Узел «балка к балке» (ребро, два ребра, уголки)", "en": "Beam-to-beam connection (fin plate, double plates, angles)", "req": ["kb_mep_filter"], "status": "beta"},

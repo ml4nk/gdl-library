@@ -28,6 +28,18 @@ foreach ($o in $m.objects) {
     Copy-Item -LiteralPath (Join-Path $src $o.file) -Destination $dst
 }
 Write-Host ("Copied {0} objects" -f $m.objects.Count)
+# bundles: folder with macros / tables that objects need; not listed as objects, goes to the section zip and the full zip
+$bundle = @()
+foreach ($b in $m.bundles) {
+    if (-not (Test-Path -LiteralPath $b.from)) { throw "Bundle not found: $($b.from)" }
+    New-Item -ItemType Directory -Force (Join-Path $objDir $b.to) | Out-Null
+    foreach ($f in (Get-ChildItem -LiteralPath $b.from -File)) {
+        $rel = Join-Path $b.to $f.Name
+        Copy-Item -LiteralPath $f.FullName -Destination (Join-Path $objDir $rel)
+        $bundle += [pscustomobject]@{ file = $rel; sec = $b.sec }
+    }
+}
+Write-Host ("Bundle files: {0}" -f $bundle.Count)
 
 # 2. README
 function Get-RawUrl([string]$rel) {
@@ -90,9 +102,9 @@ function New-Pack([string]$name, $objs) {
         [void][IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, "$repo\LICENSE", 'ml4nk GDL/LICENSE.txt', 'Optimal')
     } finally { $zip.Dispose() }
 }
-New-Pack 'gdl-library-full' $m.objects
+New-Pack 'gdl-library-full' (@($m.objects) + $bundle)
 foreach ($k in $secKeys) {
-    New-Pack "gdl-library-$k" @($m.objects | Where-Object { $_.sec -eq $k })
+    New-Pack "gdl-library-$k" @((@($m.objects) + $bundle) | Where-Object { $_.sec -eq $k -or $_.sec -eq '*' })
 }
 Get-ChildItem $dist | ForEach-Object { Write-Host ("  {0}  {1:N0} KB" -f $_.Name, ($_.Length/1KB)) }
 

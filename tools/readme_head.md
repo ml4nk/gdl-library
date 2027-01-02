@@ -23,7 +23,8 @@ Single object — link in the table below. Unzip the archive and add the folder 
 ## Зависимости · Dependencies
 
 - Объекты КМ используют макрос `kb_mep_filter` — он есть в комплекте (`КМ/_ПМВ`). / KM objects use the included `kb_mep_filter` macro.
-- Фасонка, Профиль универсальный и Маркировка сборки вызывают макросы библиотеки [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl) — подключите её отдельно. / These objects call macros from [kuvbur/gdl_bibl](https://github.com/kuvbur/gdl_bibl); install it separately.
+- Фасонка, Профиль универсальный и Маркировка сборки вызывают макросы из папки `Макросы/ml` — она есть в архивах «Вся библиотека» и «КМ». Отдельный .gsm этих объектов без неё не работает. / These objects call macros from `Макросы/ml`, included in the full and KM packages; a single .gsm will not work without that folder.
+- Папка `ПМВ` — свои разделы параметров модельного вида (фильтры, детализация). По умолчанию выключены: включаются галочкой «Брать настройки отсюда». Объекты работают и без неё. / `ПМВ` adds optional Model View Options pages (filters, level of detail), off by default; objects also work without it.
 - Врезки MEP (папки `MEP`) работают сами по себе: библиотеки и макросы kuvbur им больше не нужны. / MEP in-line fittings (`MEP` folders) are self-contained; the kuvbur libraries and macros are no longer required.
 
 ## Отказ от ответственности · Disclaimer
@@ -36,3 +37,5 @@ Single object — link in the table below. Unzip the archive and add the folder 
 
 [CC BY 4.0](LICENSE) — можно использовать, в том числе в коммерческих проектах, изменять и распространять с указанием автора: **ml4nk.asia**.
 Free to use (including commercial projects), modify and share with attribution: **ml4nk.asia**.
+
+Часть макросов в `Макросы/ml` — копии макросов [kuvbur](https://github.com/kuvbur/gdl_bibl) (CC0 1.0) под новыми именами, это указано в начале скрипта каждой копии. Остальные макросы и таблицы сортамента — ml4nk. / Some macros in `Макросы/ml` are renamed copies of [kuvbur](https://github.com/kuvbur/gdl_bibl) macros (CC0 1.0), as noted at the top of each script; the other macros and the section tables are by ml4nk.
